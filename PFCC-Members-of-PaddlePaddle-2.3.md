@@ -4,9 +4,9 @@
 | [fuqianya](https://github.com/fuqianya) | add AlexNet([#36058](https://github.com/PaddlePaddle/Paddle/pull/36058))<br> add Squeezenet([#36066](https://github.com/PaddlePaddle/Paddle/pull/36066))<br>add DenseNet([#36069](https://github.com/PaddlePaddle/Paddle/pull/36069)) |
 | [gsq7474741](https://github.com/gsq7474741) | add ZeroPad2d([#37151](https://github.com/PaddlePaddle/Paddle/pull/37151)) |
 | [chenyanlann](https://github.com/chenyanlann) | add Java Front APIs for Paddle Inference ([#37162](https://github.com/PaddlePaddle/Paddle/pull/37162)) |
-|[S-HuaBomb](https://github.com/S-HuaBomb) |Add New API nn.HingeEmbeddingLoss[#37540](https://github.com/PaddlePaddle/Paddle/pull/37540) |
-|[guguguzi](https://github.com/guguguzi) |Add api MultiplicativeDecay[#38250](https://github.com/PaddlePaddle/Paddle/pull/38250) <br> fix bug for MultiplicativeDecay[#41850](https://github.com/PaddlePaddle/Paddle/pull/41850)|
-|[Li-fAngyU](https://github.com/Li-fAngyU) |Add New API paddle.nanmean[40472](https://github.com/PaddlePaddle/Paddle/pull/40472) |
-|[Liyulingyue](https://github.com/Liyulingyue) |fix paddle.vision.transforms.ToTensor en docs[#40647](https://github.com/PaddlePaddle/Paddle/pull/40647) <br> fix paddle.vision.transforms.Resize en docs[#40719](https://github.com/PaddlePaddle/Paddle/pull/40719) <br> Fix paddle.t doc en and the annotation display on 4 en docs[#40984](https://github.com/PaddlePaddle/Paddle/pull/40984)|
-|[liyongchao911](https://github.com/liyongchao911) |fix docs for math equation dispaly issue[#42058](https://github.com/PaddlePaddle/Paddle/pull/42058) |
+|[S-HuaBomb](https://github.com/S-HuaBomb) |Add New API nn.HingeEmbeddingLoss([#37540](https://github.com/PaddlePaddle/Paddle/pull/37540)) |
+|[guguguzi](https://github.com/guguguzi) |Add api MultiplicativeDecay([#38250](https://github.com/PaddlePaddle/Paddle/pull/38250)) <br> fix bug for MultiplicativeDecay([#41850](https://github.com/PaddlePaddle/Paddle/pull/41850))|
+|[Li-fAngyU](https://github.com/Li-fAngyU) |Add New API paddle.nanmean([#40472](https://github.com/PaddlePaddle/Paddle/pull/40472)) |
+|[Liyulingyue](https://github.com/Liyulingyue) |fix paddle.vision.transforms.ToTensor en docs([#40647](https://github.com/PaddlePaddle/Paddle/pull/40647)) <br> fix paddle.vision.transforms.Resize en docs([#40719](https://github.com/PaddlePaddle/Paddle/pull/40719)) <br> Fix paddle.t doc en and the annotation display on 4 en docs([#40984](https://github.com/PaddlePaddle/Paddle/pull/40984))|
+|[liyongchao911](https://github.com/liyongchao911) |fix docs for math equation dispaly issue([#42058](https://github.com/PaddlePaddle/Paddle/pull/42058)) |
 
